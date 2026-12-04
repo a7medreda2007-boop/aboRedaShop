@@ -1,0 +1,20 @@
+
+:global(#root > main) {
+  flex: 1 0 auto;
+  min-width: 0;
+  width: 100%;
+}
+
+:global(#root > main > *) {
+  min-width: 0;
+}
+
+:global(#root > footer) {
+  flex-shrink: 0;
+}
+
+@media (max-width: 575.98px) {
+  :global(#root > main) {
+    overflow-x: clip;
+  }
+}

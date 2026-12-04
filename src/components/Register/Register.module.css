@@ -1,0 +1,108 @@
+
+:global(section:has(input#rePassword)) {
+  min-height: 75vh;
+  padding-block: 45px !important;
+  background:
+    radial-gradient(circle at top left, rgba(224, 164, 88, 0.12), transparent 35%),
+    var(--brand-bg);
+}
+
+:global(section:has(input#rePassword) h2) {
+  color: var(--brand-text);
+  font-size: clamp(2rem, 4vw, 2.7rem);
+  letter-spacing: -1px;
+}
+
+:global(section:has(input#rePassword) .mb-5 > p) {
+  color: var(--brand-muted);
+  font-size: 0.9rem;
+}
+
+:global(section:has(input#rePassword) .mb-5 > p a) {
+  color: var(--brand-primary) !important;
+  font-weight: 700;
+}
+
+:global(section:has(input#rePassword) .col-12.col-lg-5 form) {
+  padding: 28px;
+  border: 1px solid var(--brand-border);
+  border-radius: 16px;
+  background: var(--brand-surface);
+  box-shadow: var(--brand-shadow);
+}
+
+:global(section:has(input#rePassword) .form-floating) {
+  margin-bottom: 18px !important;
+}
+
+:global(section:has(input#rePassword) .form-control) {
+  height: 58px;
+  border: 1px solid var(--brand-border) !important;
+  border-radius: 9px !important;
+  background: #fffdf9;
+  color: var(--brand-text);
+  box-shadow: none;
+}
+
+:global(section:has(input#rePassword) .form-control:focus) {
+  border-color: var(--brand-primary) !important;
+  box-shadow: 0 0 0 3px rgba(181, 80, 45, 0.1);
+}
+
+:global(section:has(input#rePassword) .form-floating label) {
+  color: var(--brand-muted);
+}
+
+:global(section:has(input#rePassword) .text-danger) {
+  padding-top: 5px;
+  font-size: 0.78rem;
+}
+
+:global(section:has(input#rePassword) form button.btn-dark) {
+  padding: 14px;
+  border: 0;
+  border-radius: 9px !important;
+  background: var(--brand-primary);
+  color: white;
+  font-weight: 700;
+}
+
+:global(section:has(input#rePassword) form button.btn-dark:hover) {
+  background: var(--brand-primary-dark);
+}
+
+:global(section:has(input#rePassword) .alert-danger) {
+  border-radius: 10px;
+  font-size: 0.88rem;
+}
+
+:global(section:has(input#rePassword) .btn-outline-dark) {
+  min-height: 53px;
+  padding: 13px 16px;
+  border-color: var(--brand-border);
+  border-radius: 9px !important;
+  background: var(--brand-surface);
+  color: var(--brand-text);
+  font-size: 0.85rem;
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+:global(section:has(input#rePassword) .btn-outline-dark:hover) {
+  border-color: var(--brand-secondary);
+  background: #f9f0e5;
+  color: var(--brand-text);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 575.98px) {
+  :global(section:has(input#rePassword)) {
+    padding-block: 28px !important;
+  }
+
+  :global(section:has(input#rePassword) .col-12.col-lg-5 form) {
+    padding: 20px;
+  }
+}

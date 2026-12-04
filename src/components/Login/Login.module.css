@@ -1,0 +1,80 @@
+
+:global(section:has(input#email):has(input#password):not(:has(input#rePassword))) {
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  padding-block: 55px !important;
+  background:
+    radial-gradient(circle at top left, rgba(224, 164, 88, 0.12), transparent 35%),
+    var(--brand-bg);
+}
+
+:global(section:has(input#email):has(input#password):not(:has(input#rePassword)) h2) {
+  margin-bottom: 12px;
+  color: var(--brand-text);
+  font-size: clamp(2rem, 4vw, 2.7rem);
+  letter-spacing: -1px;
+}
+
+:global(section:has(input#email):has(input#password):not(:has(input#rePassword)) .col-12.col-lg-5 form) {
+  padding: 30px;
+  border: 1px solid var(--brand-border);
+  border-radius: 16px;
+  background: var(--brand-surface);
+  box-shadow: var(--brand-shadow);
+}
+
+:global(section:has(input#email):has(input#password):not(:has(input#rePassword)) .form-floating) {
+  margin-bottom: 22px !important;
+}
+
+:global(section:has(input#email):has(input#password):not(:has(input#rePassword)) .form-control) {
+  height: 58px;
+  border: 1px solid var(--brand-border) !important;
+  border-radius: 9px !important;
+  background: #fffdf9;
+  color: var(--brand-text);
+  box-shadow: none;
+}
+
+:global(section:has(input#email):has(input#password):not(:has(input#rePassword)) .form-control:focus) {
+  border-color: var(--brand-primary) !important;
+  box-shadow: 0 0 0 3px rgba(181, 80, 45, 0.1);
+}
+
+:global(section:has(input#email):has(input#password):not(:has(input#rePassword)) .form-floating label) {
+  color: var(--brand-muted);
+}
+
+:global(section:has(input#email):has(input#password):not(:has(input#rePassword)) .text-danger) {
+  padding-top: 6px;
+  font-size: 0.8rem;
+}
+
+:global(section:has(input#email):has(input#password):not(:has(input#rePassword)) form button) {
+  padding: 14px;
+  border: 0;
+  border-radius: 9px !important;
+  background: var(--brand-primary);
+  color: white;
+  font-weight: 700;
+}
+
+:global(section:has(input#email):has(input#password):not(:has(input#rePassword)) form button:hover) {
+  background: var(--brand-primary-dark);
+}
+
+:global(section:has(input#email):has(input#password):not(:has(input#rePassword)) .alert) {
+  border-radius: 10px;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 575.98px) {
+  :global(section:has(input#email):has(input#password):not(:has(input#rePassword))) {
+    padding-block: 30px !important;
+  }
+
+  :global(section:has(input#email):has(input#password):not(:has(input#rePassword)) .col-12.col-lg-5 form) {
+    padding: 22px;
+  }
+}

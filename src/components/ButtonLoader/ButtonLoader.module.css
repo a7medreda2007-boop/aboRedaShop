@@ -1,0 +1,10 @@
+
+:global(.d-inline-flex.justify-content-center.align-items-center) {
+  min-width: 45px;
+  min-height: 22px;
+  vertical-align: middle;
+}
+
+:global(.d-inline-flex.justify-content-center.align-items-center svg) {
+  display: block;
+}

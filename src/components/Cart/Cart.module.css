@@ -1,0 +1,121 @@
+
+:global(.gradient-custom) {
+  min-height: 75vh;
+  background:
+    radial-gradient(circle at top left, rgba(224, 164, 88, 0.12), transparent 35%),
+    var(--brand-bg);
+}
+
+:global(.gradient-custom > .container) {
+  padding-block: 55px !important;
+}
+
+:global(.gradient-custom .card) {
+  overflow: hidden;
+  border: 1px solid var(--brand-border);
+  border-radius: var(--brand-radius);
+  background: var(--brand-surface);
+  box-shadow: var(--brand-shadow);
+}
+
+:global(.gradient-custom .card-header) {
+  padding: 18px 22px !important;
+  background: #f3e8db;
+  border-bottom: 1px solid var(--brand-border);
+}
+
+:global(.gradient-custom .card-header h5) {
+  color: var(--brand-text);
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+:global(.gradient-custom .card-body) {
+  padding: 24px;
+}
+
+:global(.gradient-custom .card-body > .row) {
+  align-items: center;
+  row-gap: 18px;
+}
+
+:global(.gradient-custom .card-body img.w-100) {
+  width: 100%;
+  max-height: 180px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #faf5ed;
+}
+
+:global(.gradient-custom .card-body p strong) {
+  color: var(--brand-text);
+  line-height: 1.7;
+}
+
+:global(.gradient-custom .btn-danger) {
+  border: 0;
+  border-radius: 8px;
+  background: #b84b3a;
+}
+
+:global(.gradient-custom .btn-danger:hover) {
+  background: #94392d;
+}
+
+:global(.gradient-custom .btn-primary) {
+  border-color: var(--brand-primary);
+  background: var(--brand-primary);
+  color: white;
+  border-radius: 9px;
+}
+
+:global(.gradient-custom .btn-primary:hover) {
+  border-color: var(--brand-primary-dark);
+  background: var(--brand-primary-dark);
+}
+
+:global(.gradient-custom .card-body > .d-flex) {
+  align-items: center;
+}
+
+:global(.gradient-custom .card-body .d-flex span) {
+  min-width: 32px;
+  color: var(--brand-text);
+  font-weight: 800;
+  text-align: center;
+}
+
+:global(.gradient-custom .card-body .list-group-item) {
+  background: transparent;
+  color: var(--brand-text);
+}
+
+:global(.gradient-custom .card-body .btn-lg) {
+  width: 100%;
+  padding: 13px 18px;
+  font-size: 0.95rem;
+}
+
+:global(.gradient-custom .text-center.py-5) {
+  color: var(--brand-muted);
+  padding-block: 90px !important;
+}
+
+:global(.gradient-custom .text-center.py-5 i) {
+  margin-bottom: 18px;
+  color: var(--brand-secondary);
+}
+
+@media (max-width: 767.98px) {
+  :global(.gradient-custom > .container) {
+    padding-block: 28px !important;
+  }
+
+  :global(.gradient-custom .card-body) {
+    padding: 18px;
+  }
+
+  :global(.gradient-custom .card-body img.w-100) {
+    max-height: 220px;
+  }
+}

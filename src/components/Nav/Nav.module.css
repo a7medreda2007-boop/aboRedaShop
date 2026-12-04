@@ -1,0 +1,176 @@
+
+.navVisible,
+.navHidden {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  width: 100%;
+  background: rgba(255, 253, 249, 0.97);
+  border-bottom: 1px solid var(--brand-border);
+  box-shadow: 0 3px 18px rgba(43, 33, 24, 0.05);
+  backdrop-filter: blur(14px);
+  transition:
+    transform 0.3s ease,
+    background-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.navVisible {
+  transform: translateY(0);
+}
+
+.navHidden {
+  transform: translateY(-110%);
+}
+
+.navScrolled {
+  background: rgba(255, 253, 249, 0.501);
+  box-shadow: 0 5px 22px rgba(43, 33, 24, 0.08);
+  
+}
+
+.navVisible :global(.container),
+.navHidden :global(.container) {
+  min-height: 76px;
+  gap: 18px;
+}
+
+.navVisible :global(.navbar-brand),
+.navHidden :global(.navbar-brand) {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.navVisible :global(.navbar-brand img),
+.navHidden :global(.navbar-brand img) {
+  width: auto;
+  max-width: 175px;
+  height: 45px;
+  object-fit: contain;
+}
+
+.navVisible :global(.navbar-nav),
+.navHidden :global(.navbar-nav) {
+  gap: 8px;
+}
+
+.navVisible :global(.nav-link),
+.navHidden :global(.nav-link) {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 13px !important;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--brand-text);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition:
+    color 0.2s ease,
+    background 0.2s ease;
+}
+
+.navVisible :global(.nav-link:hover),
+.navHidden :global(.nav-link:hover),
+.navVisible :global(.nav-link.active),
+.navHidden :global(.nav-link.active) {
+  background: #f5e9dc;
+  color: var(--brand-primary);
+}
+
+.navVisible :global(.nav-link::after),
+.navHidden :global(.nav-link::after) {
+  position: absolute;
+  right: 13px;
+  bottom: 5px;
+  left: 13px;
+  height: 2px;
+  background: var(--brand-primary);
+  content: "";
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.2s ease;
+}
+
+.navVisible :global(.navbar-nav .nav-link:hover::after),
+.navVisible :global(.navbar-nav .nav-link.active::after),
+.navHidden :global(.navbar-nav .nav-link:hover::after),
+.navHidden :global(.navbar-nav .nav-link.active::after) {
+  transform: scaleX(1);
+}
+
+.navVisible :global(.nav-link p),
+.navHidden :global(.nav-link p) {
+  margin: 0;
+}
+
+.navVisible :global(.nav-link svg),
+.navHidden :global(.nav-link svg) {
+  color: var(--brand-primary) !important;
+}
+
+.navVisible :global(.navbar-toggler),
+.navHidden :global(.navbar-toggler) {
+  padding: 8px 11px;
+  border-color: var(--brand-border);
+  border-radius: 8px;
+  box-shadow: none;
+}
+
+.navVisible :global(.navbar-toggler:focus),
+.navHidden :global(.navbar-toggler:focus) {
+  box-shadow: 0 0 0 3px rgba(181, 80, 45, 0.13);
+}
+
+.navVisible :global(.navbar-collapse),
+.navHidden :global(.navbar-collapse) {
+  align-items: center;
+}
+
+.navVisible :global(.navbar-collapse > .d-flex),
+.navHidden :global(.navbar-collapse > .d-flex) {
+  gap: 12px !important;
+}
+
+@media (max-width: 991.98px) {
+  .navVisible :global(.container),
+  .navHidden :global(.container) {
+    min-height: 68px;
+  }
+
+  .navVisible :global(.navbar-collapse),
+  .navHidden :global(.navbar-collapse) {
+    padding: 12px 0 18px;
+  }
+
+  .navVisible :global(.navbar-nav),
+  .navHidden :global(.navbar-nav) {
+    align-items: stretch;
+    gap: 3px;
+  }
+
+  .navVisible :global(.navbar-collapse > .d-flex),
+  .navHidden :global(.navbar-collapse > .d-flex) {
+    justify-content: flex-start;
+    margin: 12px 0 0 !important;
+    padding-top: 12px;
+    border-top: 1px solid var(--brand-border);
+  }
+
+  .navVisible :global(.nav-link),
+  .navHidden :global(.nav-link) {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .navVisible :global(.navbar-brand img),
+  .navHidden :global(.navbar-brand img) {
+    max-width: 145px;
+    height: 39px;
+  }
+}

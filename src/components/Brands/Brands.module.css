@@ -1,0 +1,73 @@
+
+:global(.container:has(> div > .w-25 img)) {
+  padding-block: 55px;
+}
+
+:global(.container:has(> div > .w-25 img) > div) {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+  gap: 24px;
+}
+
+:global(.container:has(> div > .w-25 img) > div > .w-25) {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100% !important;
+  min-width: 0;
+  min-height: 235px;
+  padding: 22px;
+  overflow: hidden;
+  background: var(--brand-surface);
+  border: 1px solid var(--brand-border);
+  border-radius: var(--brand-radius);
+  box-shadow: var(--brand-shadow);
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+  animation: brandFadeIn 0.4s ease both;
+}
+
+:global(.container:has(> div > .w-25 img) > div > .w-25:hover) {
+  transform: translateY(-6px);
+  border-color: var(--brand-secondary);
+  box-shadow: var(--brand-shadow-hover);
+}
+
+:global(.container:has(> div > .w-25 img) > div > .w-25 img) {
+  width: 100%;
+  height: 145px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  transition: transform 0.3s ease;
+}
+
+:global(.container:has(> div > .w-25 img) > div > .w-25:hover img) {
+  transform: scale(1.05);
+}
+
+:global(.container:has(> div > .w-25 img) samp) {
+  margin-top: 15px;
+  color: var(--brand-text);
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+@media (max-width: 575.98px) {
+  :global(.container:has(> div > .w-25 img) > div) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 13px;
+  }
+
+  :global(.container:has(> div > .w-25 img) > div > .w-25) {
+    min-height: 190px;
+    padding: 14px;
+  }
+
+  :global(.container:has(> div > .w-25 img) > div > .w-25 img) {
+    height: 115px;
+  }
+}

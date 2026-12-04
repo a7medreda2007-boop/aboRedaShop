@@ -1,0 +1,7 @@
+.loaderScreen {
+  width: 100%;
+  min-height: calc(100vh - 76px);
+  min-height: calc(100dvh - 76px);
+  background-color: #FFFFFF;
+  padding: 24px;
+}
